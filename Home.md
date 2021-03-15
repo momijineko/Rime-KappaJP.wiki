@@ -12,7 +12,7 @@
 
 ## 使用方法和注意事項
 
-使用前請先閱讀 [河童五筆簡介](https://github.com/momijineko/Rime-KappaJP/blob/master/%E6%B2%B3%E7%AB%A5%E4%BA%94%E7%AD%86%E7%B0%A1%E4%BB%8B.md) 。
+使用前請先閱讀 [河童五筆簡介](https://github.com/momijineko/Rime-KappaJP/wiki/%E6%B2%B3%E7%AB%A5%E4%BA%94%E7%AD%86%E7%B0%A1%E4%BB%8B) 。
 
 將本倉庫根目錄下的文檔直接複製入 RIME 用戶文件夾部署即可。
 
