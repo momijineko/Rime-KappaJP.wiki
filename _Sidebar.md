@@ -1,0 +1,1 @@
+[方案簡介](https://github.com/momijineko/Rime-KappaJP/wiki/河童五筆簡介#方案簡介)
