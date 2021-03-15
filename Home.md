@@ -6,7 +6,8 @@
 
 - 本方案原作者爲 [零尾河童](https://github.com/zerobikappa/rime-kappajp86)，本人只是移植到 rime 平臺。
 - 本方案借用了 sgalal 製作的 [rime 訓讀み](https://github.com/sgalal/rime-kunyomi) 方案的 OpenCC 部分。
-- 本方案遵循 MIT License。
+- 本 wiki 文檔係採用<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示-非商業性-相同方式分享 4.0 國際 授權條款</a>授權。
+- 本方案遵循 MIT License 開放源代碼。
 
 ## 使用方法和注意事項
 
