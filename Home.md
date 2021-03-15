@@ -26,7 +26,7 @@ patch:
     #- {accept: period, send: Page_Down, when: has_menu}
 ```
 
-本方案一級簡碼較之原版河童五筆有所改動。請查看 [一級簡碼表](https://github.com/momijineko/Rime-KappaJP/blob/master/%E4%B8%80%E7%B4%9A%E7%B0%A1%E7%A2%BC%E8%A1%A8.md)。
+本方案一級簡碼較之原版河童五筆有所改動。請查看 [一級簡碼表](https://github.com/momijineko/Rime-KappaJP/wiki/%E4%B8%80%E7%B4%9A%E7%B0%A1%E7%A2%BC%E5%B0%8D%E7%85%A7%E8%A1%A8)。
 
 如有詞序不正確或是不和使用習慣者請自行編輯相關詞庫。
 
