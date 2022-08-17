@@ -16,4 +16,4 @@
 
 
 # 其他
-- [一種小鍵盤全角方案](https://github.com/momijineko/RimeKappaJP/wiki/Rime%E5%8F%AF%E8%A1%8C%E7%9A%84%E4%B8%80%E7%A8%AE%E5%B0%8F%E9%8D%B5%E7%9B%A4%E5%85%A8%E8%A7%92%E8%BC%B8%E5%85%A5%E6%96%B9%E6%A1%88)
+- [一種小鍵盤全角方案](https://github.com/momijineko/Rime-KappaJP/wiki/Rime%E5%8F%AF%E8%A1%8C%E7%9A%84%E4%B8%80%E7%A8%AE%E5%B0%8F%E9%8D%B5%E7%9B%A4%E5%85%A8%E8%A7%92%E8%BC%B8%E5%85%A5%E6%96%B9%E6%A1%88)
